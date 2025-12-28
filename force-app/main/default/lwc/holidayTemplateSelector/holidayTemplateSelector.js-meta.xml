@@ -6,9 +6,10 @@
     <targets>
         <target>lightning__AgentforceInput</target>
     </targets>
-  <targetConfigs>
+      <targetConfigs>
       <targetConfig targets="lightning__AgentforceInput">
         <targetType name="c__holidayTemplateSelector"/>
       </targetConfig>
   </targetConfigs>
+
 </LightningComponentBundle>
